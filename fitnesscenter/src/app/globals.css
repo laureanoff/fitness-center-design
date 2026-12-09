@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Tokens extraídos del diseño de Figma */
+@theme {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy: #1e2d46;
+  --color-muted: #627087;
+  --color-brand: #315b9a;
+  --color-magenta: #c84285;
+  --color-magenta-dark: #a82e6c;
+  --color-track: #c9d8f0;
+  --color-line: #dce3ef;
+  --color-violet: #4a397d;
+  --color-tint-blue: rgba(231, 238, 250, 0.68);
+  --color-tint-pink: rgba(249, 232, 240, 0.66);
+  --color-tint-gray: rgba(244, 246, 250, 0.68);
+  --color-glass: rgba(255, 255, 255, 0.68);
+  --color-glass-line: rgba(255, 255, 255, 0.85);
+
+  --shadow-glass: 0 5px 16px 0 rgba(49, 91, 154, 0.06);
+  --shadow-glass-sm: 0 5px 16px 0 rgba(49, 91, 154, 0.05);
+
+  --radius-card: 24px;
+  --radius-tile: 18px;
+}
+
+html, body { height: 100%; }
+body {
+  font-family: var(--font-sans);
+  color: var(--color-navy);
+  background: #e9eef8;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bg-fc {
+  background-image: linear-gradient(112.918deg, rgb(231, 239, 252) 14.184%, rgb(245, 234, 245) 49.645%, rgb(237, 242, 252) 85.106%);
+}
+.bg-hero {
+  background-image: linear-gradient(143.559deg, rgb(49, 91, 154) 14.184%, rgb(74, 57, 125) 85.106%);
+}
+
+/* Superficies de cristal */
+.glass { background: var(--color-glass); border: 1px solid var(--color-glass-line); box-shadow: var(--shadow-glass); }
+.glass-blue { background: var(--color-tint-blue); border: 1px solid var(--color-glass-line); box-shadow: var(--shadow-glass); }
+.glass-pink { background: var(--color-tint-pink); border: 1px solid var(--color-glass-line); box-shadow: var(--shadow-glass); }
+.glass-gray { background: var(--color-tint-gray); border: 1px solid var(--color-glass-line); box-shadow: var(--shadow-glass); }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+button, a { -webkit-user-select: none; user-select: none; }
+button:active:not(:disabled), a:active { transform: scale(0.985); }
+button { transition: transform 120ms ease, opacity 120ms ease, background-color 160ms ease; }
+input, select, textarea { font: inherit; color: inherit; }
+input::placeholder, textarea::placeholder { color: var(--color-muted); }
